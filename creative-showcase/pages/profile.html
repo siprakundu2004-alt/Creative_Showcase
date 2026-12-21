@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile - Creative Showcase</title>
+    <link rel="stylesheet" href="../styles/main.css">
+    <link rel="stylesheet" href="../styles/profile.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="../index.html" class="logo">Creative Showcase</a>
+            <div class="nav-links">
+                <a href="../index.html" class="nav-link">Home</a>
+                <a href="#gallery" class="nav-link">My Gallery</a>
+                <a href="profile.html" class="nav-link">Profile</a>
+                <button id="logout-btn" class="btn btn-danger">Logout</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container profile-container">
+            <!-- Profile Header -->
+            <div class="profile-header">
+                <div class="profile-info">
+                    <div class="profile-avatar" id="user-avatar">
+                        <!-- Avatar will be generated from initials -->
+                    </div>
+                    <div class="profile-details">
+                        <h1 id="username-display">Loading...</h1>
+                        <p id="user-email">Loading...</p>
+                        <div class="profile-stats">
+                            <div class="stat">
+                                <span class="stat-number" id="image-count">0</span>
+                                <span class="stat-label">Images</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-number" id="follower-count">0</span>
+                                <span class="stat-label">Followers</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-number" id="following-count">0</span>
+                                <span class="stat-label">Following</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Dashboard -->
+            <div class="dashboard-grid">
+                <!-- Sidebar -->
+                <aside class="dashboard-sidebar">
+                    <h3 class="section-title">Quick Actions</h3>
+                    <div class="sidebar-actions">
+                        <button id="upload-btn" class="btn btn-primary mb-1" style="width: 100%;">
+                            Upload New Image
+                        </button>
+                        <button id="edit-profile-btn" class="btn btn-secondary mb-1" style="width: 100%;">
+                            Edit Profile
+                        </button>
+                        <button id="share-profile-btn" class="btn btn-secondary" style="width: 100%;">
+                            Share Profile
+                        </button>
+                    </div>
+                    
+                    <h3 class="section-title mt-3">Settings</h3>
+                    <div class="sidebar-settings">
+                        <button id="privacy-settings" class="btn btn-secondary mb-1" style="width: 100%;">
+                            Privacy Settings
+                        </button>
+                        <button id="notification-settings" class="btn btn-secondary" style="width: 100%;">
+                            Notifications
+                        </button>
+                    </div>
+                </aside>
+
+                <!-- Main Content -->
+                <div class="dashboard-main">
+                    <!-- Upload Section -->
+                    <div class="upload-section">
+                        <h2 class="section-title">Upload New Artwork</h2>
+                        <form id="upload-form" class="upload-form">
+                            <div class="upload-area" id="drop-area">
+                                <div class="upload-icon">📁</div>
+                                <p>Drag & drop your images here or click to browse</p>
+                                <p class="text-light">Max file size: 5MB • Supported formats: JPG, PNG, GIF</p>
+                                <input type="file" id="file-input" class="file-input" accept="image/*" multiple>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="image-title">Title</label>
+                                <input type="text" id="image-title" placeholder="Give your artwork a title">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="image-description">Description</label>
+                                <textarea id="image-description" rows="3" placeholder="Describe your artwork"></textarea>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="image-tags">Tags (comma separated)</label>
+                                <input type="text" id="image-tags" placeholder="e.g., digital art, landscape, abstract">
+                            </div>
+                            
+                            <div class="form-actions">
+                                <button type="button" id="cancel-upload" class="btn btn-secondary">Cancel</button>
+                                <button type="submit" class="btn btn-primary">Upload Image</button>
+                            </div>
+                        </form>
+                    </div>
+
+                    <!-- User's Gallery -->
+                    <div id="gallery">
+                        <h2 class="section-title">My Gallery</h2>
+                        <div id="user-gallery" class="image-grid">
+                            <!-- Images will be loaded here -->
+                        </div>
+                        <div id="empty-gallery" class="empty-state hidden">
+                            <div class="empty-state-icon">🎨</div>
+                            <h3>No images yet</h3>
+                            <p>Upload your first artwork to start your gallery!</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Creative Showcase</h3>
+                    <p>Your personal art gallery</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Account</h3>
+                    <ul>
+                        <li><a href="profile.html">My Profile</a></li>
+                        <li><a href="#">Settings</a></li>
+                        <li><a href="#">Help Center</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2024 Creative Showcase. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../scripts/auth.js"></script>
+    <script src="../scripts/profile.js"></script>
+</body>
+</html>

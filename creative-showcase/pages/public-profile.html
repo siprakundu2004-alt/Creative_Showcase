@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title id="page-title">User Profile - Creative Showcase</title>
+    <link rel="stylesheet" href="../styles/main.css">
+    <link rel="stylesheet" href="../styles/profile.css">
+    <link rel="stylesheet" href="../styles/mosaic.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="../index.html" class="logo">Creative Showcase</a>
+            <div class="nav-links">
+                <a href="../index.html" class="nav-link">Home</a>
+                <a href="#gallery" class="nav-link">Gallery</a>
+                <div id="auth-buttons">
+                    <a href="login.html" class="btn btn-secondary">Login</a>
+                    <a href="signup.html" class="btn btn-primary">Sign Up</a>
+                </div>
+                <div id="user-menu" class="hidden">
+                    <a href="profile.html" class="nav-link">My Profile</a>
+                    <button id="logout-btn" class="btn btn-danger">Logout</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container profile-container">
+            <!-- Public Profile Header -->
+            <div class="profile-header">
+                <div class="profile-info">
+                    <div class="profile-avatar" id="public-user-avatar">
+                        <!-- Avatar will be generated from initials -->
+                    </div>
+                    <div class="profile-details">
+                        <h1 id="public-username">Loading...</h1>
+                        <p id="public-user-bio">Digital artist & creator</p>
+                        <div class="profile-stats">
+                            <div class="stat">
+                                <span class="stat-number" id="public-image-count">0</span>
+                                <span class="stat-label">Artworks</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-number" id="public-follower-count">0</span>
+                                <span class="stat-label">Followers</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-number" id="public-following-count">0</span>
+                                <span class="stat-label">Following</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="profile-actions mt-2">
+                    <button id="follow-btn" class="btn btn-primary">Follow</button>
+                    <button id="share-btn" class="btn btn-secondary">Share Profile</button>
+                </div>
+            </div>
+
+            <!-- Public Gallery -->
+            <div id="gallery">
+                <h2 class="section-title">Gallery</h2>
+                <div class="mosaic-gallery" id="public-gallery">
+                    <!-- Public images will be loaded here -->
+                </div>
+                <div id="empty-public-gallery" class="empty-state">
+                    <div class="empty-state-icon">🎨</div>
+                    <h3>No public artworks yet</h3>
+                    <p>This user hasn't shared any artwork publicly.</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Creative Showcase</h3>
+                    <p>Discover amazing artists and their creations</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Explore</h3>
+                    <ul>
+                        <li><a href="../index.html">Home</a></li>
+                        <li><a href="../index.html#featured">Featured</a></li>
+                        <li><a href="#gallery">Top Artists</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2024 Creative Showcase. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../scripts/auth.js"></script>
+    <script src="../scripts/profile.js"></script>
+    <script src="../scripts/mosaic.js"></script>
+</body>
+</html>

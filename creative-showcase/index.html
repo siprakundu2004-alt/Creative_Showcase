@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creative Showcase - Home</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/mosaic.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">Creative Showcase</a>
+            <div class="nav-links">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="#featured" class="nav-link">Featured</a>
+                <a href="#about" class="nav-link">About</a>
+                <div id="auth-buttons">
+                    <a href="pages/login.html" class="btn btn-secondary">Login</a>
+                    <a href="pages/signup.html" class="btn btn-primary">Sign Up</a>
+                </div>
+                <div id="user-menu" class="hidden">
+                    <a href="pages/profile.html" class="nav-link">My Profile</a>
+                    <button id="logout-btn" class="btn btn-danger">Logout</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <main class="main-content">
+        <section class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h1>Showcase Your Creative Journey</h1>
+                    <p class="hero-subtitle">A beautiful platform for artists to share their digital memories and artwork with the world.</p>
+                    <div class="hero-buttons">
+                        <a href="pages/signup.html" class="btn btn-primary">Start Sharing</a>
+                        <a href="#featured" class="btn btn-secondary">Explore Gallery</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Gallery -->
+        <section id="featured" class="gallery-section">
+            <div class="container">
+                <h2 class="section-title">Featured Artwork</h2>
+                <p class="section-subtitle">Discover amazing creations from our community</p>
+                
+                <!-- Mosaic Gallery -->
+                <div class="mosaic-gallery" id="mosaic-gallery">
+                    <!-- Images will be loaded dynamically -->
+                </div>
+
+                <!-- Load More Button -->
+                <div class="text-center mt-4">
+                    <button id="load-more" class="btn btn-primary">Load More</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section">
+            <div class="container">
+                <h2 class="section-title">About Creative Showcase</h2>
+                <div class="about-grid">
+                    <div class="about-card">
+                        <div class="about-icon">🎨</div>
+                        <h3>Share Artwork</h3>
+                        <p>Upload and display your digital creations in a beautiful gallery format.</p>
+                    </div>
+                    <div class="about-card">
+                        <div class="about-icon">👥</div>
+                        <h3>Connect</h3>
+                        <p>Follow other artists and discover inspiring work from around the world.</p>
+                    </div>
+                    <div class="about-card">
+                        <div class="about-icon">🔒</div>
+                        <h3>Privacy Control</h3>
+                        <p>Choose what to share publicly and what to keep in your private collection.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Creative Showcase</h3>
+                    <p>A platform for artists to share and discover digital artwork and memories.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="#featured">Gallery</a></li>
+                        <li><a href="pages/login.html">Login</a></li>
+                        <li><a href="pages/signup.html">Sign Up</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Legal</h3>
+                    <ul>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Cookie Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2024 Creative Showcase. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="scripts/auth.js"></script>
+    <script src="scripts/gallery.js"></script>
+    <script src="scripts/mosaic.js"></script>
+</body>
+</html>
