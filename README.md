@@ -248,16 +248,7 @@ npm run dev
 
 ---
 
-## ⚠️ Important Notes
 
-- The current frontend is a client-side demonstration and uses browser `localStorage` for demo data.
-- Featured gallery images use placeholder images from [Picsum Photos](https://picsum.photos/).
-- Uploaded artwork previews currently use temporary object URLs generated through `URL.createObjectURL()`.
-- Uploaded image previews are not permanently stored and may reset after a page reload.
-- Real database storage, authentication, and cloud image uploads will be available after backend integration.
-- Never commit actual `.env` credentials or sensitive configuration details to GitHub.
-
----
 
 ## 📚 Learning Outcomes
 
